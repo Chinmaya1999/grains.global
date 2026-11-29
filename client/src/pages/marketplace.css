@@ -176,3 +176,35 @@ body:has(.mk-dialog[open]) { overflow: hidden; }
   .mk-dialog-in { padding: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .mkc, .mkc-ph img { transition: none; } .mk-skel { animation: none; } }
+
+/* ---------- dark theme: the marketplace inside the signed-in dashboard (.adm .demb) ----------
+   There --g is lime and the text colours are near-white, so every white surface above needs a dark one,
+   and anything filled with lime needs dark text. */
+.adm .demb .mk .mk-head { border: 1px solid rgba(255, 255, 255, .2); border-radius: 24px; background: linear-gradient(135deg, rgba(198, 255, 61, .2), rgba(94, 224, 209, .1) 55%, rgba(255, 255, 255, .05)); }
+.adm .demb .mk .mk-tag { color: var(--g); }
+.adm .demb .mk .mk-find { background: rgba(0, 0, 0, .35); border: 1px solid rgba(255, 255, 255, .24); color: var(--g); }
+.adm .demb .mk .mk-find input { border: 0; background: none; color: var(--ink); }
+
+.adm .demb .mk :is(.mk-cats, .mk-view, .mkc, .mk-offers article, .mk-none) { background: rgba(255, 255, 255, .06); border-color: var(--line); }
+.adm .demb .mk :is(.mk-tabs button, .mk-sec header button, .mk-more, .mk-none a) { background: rgba(255, 255, 255, .07); border-color: rgba(255, 255, 255, .22); color: var(--ink); }
+.adm .demb .mk :is(.mk-types button, .mk-find button, .mk-dialog header button) { background: rgba(255, 255, 255, .1); color: var(--ink); }
+.adm .demb .mk .mkc:is(:hover, :focus-within) { border-color: rgba(198, 255, 61, .55); box-shadow: 0 16px 32px rgba(0, 0, 0, .45); }
+.adm .demb .mk .mkc-facts li { background: rgba(255, 255, 255, .09); }
+.adm .demb .mk .mkc-kind, .adm .demb .mk .mk-dialog header small, .adm .demb .mk .mkc-price b, .adm .demb .mk .mk-offers b { color: var(--g); }
+.adm .demb .mk .mkc-price.none b { color: var(--ink); }
+
+/* selected and call-to-action buttons: lime with dark text */
+.adm .demb .mk :is(.mk-cats button.on, .mk-tabs button.on, .mk-types button.on, .mk-view button.on, .mkc-foot button, .mk-none button) { background: var(--g); border-color: var(--g); color: #0a0f0b; }
+.adm .demb .mk .mk-cats .mk-sub button.on { background: var(--g3); color: var(--g); }
+.adm .demb .mk .mkc-foot button:hover, .adm .demb .mk .mk-more:hover { background: var(--g2); border-color: var(--g2); color: #0a0f0b; }
+.adm .demb .mk .mk-help a[href] { background: var(--g); color: #0a0f0b; }
+
+/* the sticky toolbar needs its own backing, or products show through it while scrolling */
+.adm .demb .mk .mk-tools { padding-inline: 14px; border: 1px solid var(--line); border-radius: 14px; background: rgba(12, 20, 14, .92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+.adm .demb .mk .mk-sort select { background-color: #121a14; border-color: rgba(255, 255, 255, .22); color: var(--ink); }
+.adm .demb .mk .photo-none { background: #18221b; color: var(--mut); }
+.adm .demb .mk .mk-skel { background-image: linear-gradient(100deg, rgba(255, 255, 255, .05) 30%, rgba(255, 255, 255, .12) 50%, rgba(255, 255, 255, .05) 70%); }
+.adm .demb .mk .mk-dialog { background: #121a14; border: 1px solid rgba(255, 255, 255, .2); }
+.adm .demb .mk button.on .mk-thumb { background: rgba(10, 15, 11, .12); color: #0a0f0b; }
+.adm .demb .mk .mk-row { flex-wrap: wrap; }
+@media (max-width: 960px) { .adm .demb .mk .mk-tools { position: static; margin-inline: 0; } } /* the dashboard's own menu is the sticky bar here */
