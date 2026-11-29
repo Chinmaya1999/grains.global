@@ -1,12 +1,20 @@
 # HTTPS for Agri Global. Caddy gets and renews Let's Encrypt certificates automatically.
 # DNS A records for all three names must point at this server, and ports 80 and 443 must be open.
+# Installed and updated on the server by deploy/setup-https.sh.
 {
 	email pradipta@uuoinnovation.com
 }
 
 agriglobal.co.in {
 	encode gzip
-	reverse_proxy web:80
+	# API calls skip the web container's nginx, so there is exactly one proxy in front of the API
+	# (TRUST_PROXY=1) and rate limits see each visitor's real IP.
+	handle /api/* {
+		reverse_proxy server:5050
+	}
+	handle {
+		reverse_proxy web:80
+	}
 }
 
 www.agriglobal.co.in {
