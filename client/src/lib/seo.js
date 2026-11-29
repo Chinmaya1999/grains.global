@@ -27,7 +27,7 @@ const PAGES = {
   '/sustainability': ['Sustainability | Agri Global', 'How Agri Global supports sustainable, fair and inclusive agri trade for farmers and traders.'],
   '/livelihood': ['Farmer Livelihoods | Agri Global', 'Improving farmer livelihoods through fair market access and transparent pricing.'],
   '/contact': ['Contact Agri Global', 'Get in touch with Agri Global to buy or sell rice, request a quote or discuss trade finance. Registered office in Sample City, Gujarat.'],
-  '/documents': ['Company Registrations & Certificates | Agri Global', 'Registration details and certificates of Demo Agro Trading Private Limited, which develops Agri Global.'],
+  '/documents': ['Company Certificates | Agri Global', 'Certificates of Demo Agro Trading Private Limited, which develops Agri Global.'],
   '/privacy': ['Privacy Policy | Agri Global', 'How Agri Global collects, uses and protects your personal data.'],
   '/terms': ['Terms & Conditions | Agri Global', 'The terms for using the Agri Global platform.'],
 };

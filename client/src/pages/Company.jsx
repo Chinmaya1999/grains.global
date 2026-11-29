@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Hero, Sec, Cards, Checks, Band, Prose, Table } from '../components/Blocks.jsx';
+import { Hero, Sec, Cards, Checks, Band, Prose } from '../components/Blocks.jsx';
 import { Reveal } from '../components/bits.jsx';
 import LeadForm from '../components/LeadForm.jsx';
 import { COMPANY, SETTINGS, ABOUT, WHY, TEAM, TEAM_PHOTOS, MANIFESTO, SUSTAIN, LIVELIHOOD, PRIVACY, TERMS } from '../lib/content.js';
@@ -120,9 +120,8 @@ export const Terms = () => <Legal tag="LEGAL" title="Terms & conditions" items={
 export function Documents() {
   return (
     <>
-      <Hero tag="DOCUMENTS" title="Registrations & certificates." lede={`${COMPANY.legalName} develops Agri Global.`} />
-      <Sec tag="REGISTRATION NUMBERS" title="Our identifiers."><Table head={['Registration', 'Number']} rows={COMPANY.ids} /></Sec>
-      <Sec alt tag="CERTIFICATES" title="Available on request." lede="Copies of the certificates below are available to verified counterparties. Contact us to request them."><Checks items={COMPANY.documents} /><p style={{ marginTop: 22 }}><Link className="link" to="/contact">Request documents →</Link></p></Sec>
+      <Hero tag="DOCUMENTS" title="Certificates." lede={`${COMPANY.legalName} develops Agri Global.`} />
+      <Sec tag="CERTIFICATES" title="Available on request." lede="Copies of the certificates below are available to verified counterparties. Contact us to request them."><Checks items={COMPANY.documents} /><p style={{ marginTop: 22 }}><Link className="link" to="/contact">Request documents →</Link></p></Sec>
     </>
   );
 }

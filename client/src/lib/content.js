@@ -4,10 +4,6 @@
 export const COMPANY = {
   legalName: 'Demo Agro Trading Private Limited',
   registered: '123 Sample Street, Demo Business Park, Sample City, Sample State, India, 000000',
-  ids: [
-    ['CIN', 'U00000XX0000PTC000000'], ['Date of incorporation', 'January 1, 2020'], ['Registrar of Companies', 'RoC Demo City'],
-    ['Authorised & paid-up capital', '₹1,00,000'],
-  ],
   documents: ['Incorporation Certificate'],
   social: [
     ['YouTube', 'https://www.youtube.com/@example'], ['Instagram', 'https://www.instagram.com/example'],
@@ -362,7 +358,7 @@ export const SETTINGS = { announcement: '', contactEmail: '', whatsapp: '' };
 
 // Every block an admin may edit, with where it appears on the site.
 export const CONTENT_META = {
-  SETTINGS: ['Site settings', '/'], COMPANY: ['Company, offices, IDs & social links', '/documents'],
+  SETTINGS: ['Site settings', '/'], COMPANY: ['Company, offices & social links', '/documents'],
   ABOUT: ['About us', '/about'], WHY: ['Why us', '/why-us'], TEAM: ['Team', '/team'], MANIFESTO: ['Manifesto', '/manifesto'],
   SUSTAIN: ['Sustainability', '/sustainability'], LIVELIHOOD: ['Livelihood generation', '/livelihood'],
   PLATFORM: ['Platform', '/platform'], DTC: ['Digital Trade Corridor', '/corridor'], CORRIDOR: ['Corridor country lists', '/corridor'],
